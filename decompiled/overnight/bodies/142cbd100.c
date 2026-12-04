@@ -1,0 +1,52 @@
+/* 142cbd100 | Ghidra decompilation */
+
+void FUN_142cbd100(undefined8 param_1,uint *param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  longlong lVar3;
+  short *psVar4;
+  short *psVar5;
+  
+  if ((*(short *)((longlong)param_2 + 0x1a) != 0) && (*(longlong *)(param_2 + 4) != 0)) {
+    FreeGameMemory();
+  }
+  lVar3 = *(longlong *)(param_2 + 2);
+  if ((ulonglong)*param_2 != 0) {
+    psVar5 = (short *)(lVar3 + 0x4a);
+    lVar1 = (ulonglong)*param_2 * 0x410 + lVar3;
+    do {
+      lVar2 = 0;
+      psVar4 = psVar5;
+      do {
+        if (!SBORROW1('\0',*(char *)(lVar3 + lVar2))) {
+          *(undefined1 *)(lVar3 + lVar2) = 0x80;
+          if ((*psVar4 != 0) && (*(longlong *)(psVar4 + -5) != 0)) {
+            FreeGameMemory();
+          }
+          if ((psVar4[-8] != 0) && (*(longlong *)(psVar4 + -0xd) != 0)) {
+            FreeGameMemory();
+          }
+          if ((psVar4[-0x10] != 0) && (*(longlong *)(psVar4 + -0x15) != 0)) {
+            FreeGameMemory();
+          }
+        }
+        lVar2 = lVar2 + 1;
+        psVar4 = psVar4 + 0x20;
+      } while (lVar2 != 0x10);
+      lVar3 = lVar3 + 0x410;
+      psVar5 = psVar5 + 0x208;
+    } while (lVar3 != lVar1);
+    lVar3 = *(longlong *)(param_2 + 2);
+  }
+  param_2[1] = 0;
+  if (lVar3 != 0) {
+    FreeGameMemory(lVar3);
+  }
+  *param_2 = 0;
+  param_2[2] = 0;
+  param_2[3] = 0;
+  return;
+}
+

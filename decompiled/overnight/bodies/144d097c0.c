@@ -1,0 +1,21 @@
+/* 144d097c0 | Ghidra decompilation */
+
+void FUN_144d097c0(undefined8 param_1,undefined8 param_2,longlong param_3)
+
+{
+  int *piVar1;
+  longlong lVar2;
+  undefined1 auStack_20 [8];
+  longlong lStack_18;
+  
+  lVar2 = *(longlong *)(*(longlong *)(*(longlong *)(param_3 + 0x10) + 0x28) + 0x98);
+  FUN_1417f52e0(auStack_20,0x82a,*(undefined8 *)(*(longlong *)(lVar2 + 0x10) + 0x218));
+  FUN_1445e1130(lVar2,auStack_20);
+  piVar1 = (int *)(lStack_18 + 0x18);
+  *piVar1 = *piVar1 + -1;
+  if (*piVar1 == 0) {
+    FUN_140d0a190();
+  }
+  return;
+}
+

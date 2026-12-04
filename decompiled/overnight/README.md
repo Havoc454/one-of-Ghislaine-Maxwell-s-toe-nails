@@ -2,9 +2,9 @@
 
 Running; last checkpoint saved
 
-This session processed 8,576 address attempts in 134 batches, with 8,545 bodies recovered, including 0 previous fallbacks. It recorded 2 decompiler timeouts and added 6,232,754 bytes of pseudocode.
+This session processed 22,720 address attempts in 355 batches, with 22,687 bodies recovered, including 0 previous fallbacks. It recorded 3 decompiler timeouts and added 28,382,640 bytes of pseudocode.
 
-The queue has 24,856 addresses remaining. Measured throughput was 627.8 attempts per minute during committed batches.
+The queue has 10,713 addresses remaining. Measured throughput was 588.3 attempts per minute during committed batches.
 
 ## Review queue
 

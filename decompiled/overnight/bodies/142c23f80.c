@@ -1,0 +1,18 @@
+/* 142c23f80 | Ghidra decompilation */
+
+undefined8 * FUN_142c23f80(undefined8 param_1,undefined8 *param_2)
+
+{
+  undefined8 *in_RAX;
+  
+  if (param_2 == (undefined8 *)0x0) {
+    return in_RAX;
+  }
+  FUN_141750980();
+  *param_2 = &UNK_146347a00;
+  param_2[2] = 0;
+  param_2[3] = 0;
+  *(undefined4 *)(param_2 + 4) = 0;
+  return param_2;
+}
+

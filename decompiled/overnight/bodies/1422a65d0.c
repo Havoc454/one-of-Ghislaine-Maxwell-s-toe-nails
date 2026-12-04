@@ -1,0 +1,130 @@
+/* 1422a65d0 | Ghidra decompilation */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 * FUN_1422a65d0(undefined8 param_1,undefined8 *param_2)
+
+{
+  undefined1 auVar1 [32];
+  undefined1 auVar2 [16];
+  undefined8 *in_RAX;
+  
+  if (param_2 == (undefined8 *)0x0) {
+    return in_RAX;
+  }
+  InitObject_VTable_14630f060_140fde930();
+  auVar2 = _UNK_14615a3b0;
+  *param_2 = &UNK_1461a3e80;
+  param_2[1] = &UNK_1461a4068;
+  param_2[2] = &UNK_1461a4078;
+  param_2[3] = &UNK_1461a4088;
+  param_2[4] = &UNK_1461a4098;
+  param_2[5] = &UNK_1461a40a8;
+  *(undefined1 (*) [16])(param_2 + 0x2c) = auVar2;
+  auVar1 = vpcmpeqd_avx2(ZEXT1632(auVar2),ZEXT1632(auVar2));
+  *(undefined4 *)(param_2 + 0x2e) = 0;
+  param_2[0x2f] = 0;
+  *(undefined1 (*) [32])(param_2 + 0x30) = auVar1;
+  *(undefined1 (*) [32])(param_2 + 0x32) = auVar1;
+  *(undefined1 *)((longlong)param_2 + 0x204) = 0;
+  *(undefined4 *)(param_2 + 0x3a) = 0;
+  param_2[0x36] = 0;
+  param_2[0x37] = 0;
+  param_2[0x38] = 0;
+  param_2[0x39] = 0;
+  *(undefined4 *)(param_2 + 0x3d) = 0;
+  *(undefined1 (*) [16])(param_2 + 0x3b) = (undefined1  [16])0x0;
+  *(undefined4 *)((longlong)param_2 + 0x205) = 0x1010101;
+  *(undefined8 *)((longlong)param_2 + 0x20c) = 0;
+  *(undefined4 *)((longlong)param_2 + 0x214) = 0;
+  *(undefined2 *)((longlong)param_2 + 0x232) = 0;
+  *(undefined2 *)((longlong)param_2 + 0x235) = 0;
+  *(undefined4 *)((longlong)param_2 + 0x22c) = 0;
+  *(undefined1 (*) [16])((longlong)param_2 + 0x21c) = (undefined1  [16])0x0;
+  FUN_14052fcf0(param_2 + 0x47);
+  param_2[0x47] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x49);
+  param_2[0x49] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x4b);
+  param_2[0x4b] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x4d);
+  param_2[0x4d] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x4f);
+  param_2[0x4f] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x51);
+  param_2[0x51] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x53);
+  param_2[0x53] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x55);
+  param_2[0x55] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x57);
+  param_2[0x57] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x59);
+  param_2[0x59] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x5b);
+  param_2[0x5b] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x5d);
+  param_2[0x5d] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x5f);
+  param_2[0x5f] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x61);
+  param_2[0x61] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 99);
+  param_2[99] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x65);
+  param_2[0x65] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x67);
+  param_2[0x67] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x69);
+  param_2[0x69] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x6b);
+  param_2[0x6b] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x6d);
+  param_2[0x6d] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x6f);
+  param_2[0x6f] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x71);
+  param_2[0x71] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x73);
+  param_2[0x73] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x75);
+  param_2[0x75] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x77);
+  param_2[0x77] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x79);
+  param_2[0x79] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x7b);
+  param_2[0x7b] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x7d);
+  param_2[0x7d] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x7f);
+  param_2[0x7f] = &UNK_14658ff50;
+  FUN_14052fcf0(param_2 + 0x81);
+  param_2[0x81] = &UNK_14658ff50;
+  param_2[0x83] = 0;
+  param_2[0x84] = 0;
+  param_2[0x85] = 0;
+  param_2[0x86] = 0;
+  param_2[0x87] = 0;
+  param_2[0x88] = 0;
+  param_2[0x89] = 0;
+  param_2[0x8a] = 0;
+  param_2[0x8b] = 0;
+  param_2[0x8c] = 0;
+  param_2[0x8d] = 0;
+  param_2[0x8e] = 0;
+  param_2[0x8f] = 0;
+  param_2[0x90] = 0;
+  param_2[0x91] = 0;
+  param_2[0x92] = 0;
+  param_2[0x93] = 0;
+  param_2[0x94] = 0;
+  param_2[0x95] = 0;
+  param_2[0x96] = 0;
+  FUN_145a17180(param_2 + 0x97,param_2);
+  param_2[0xc0] = &UNK_146598800;
+  param_2[0xc2] = 0;
+  *(undefined4 *)(param_2 + 0xc3) = 0;
+  return param_2;
+}
+

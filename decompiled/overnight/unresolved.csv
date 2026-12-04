@@ -23,6 +23,7 @@
 0x142d13d30,ambiguous,Independent entry evidence needed for jump,0x142d13e20,
 0x1431face0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001455bc4fd) overlaps instruction at (ram,0x0001455bc4fb)",,../assembly/1431face0.asm
 0x1434b4490,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001411e3bef) overlaps instruction at (ram,0x0001411e3bed)",,../assembly/1434b4490.asm
+0x1437e51a0,failed,No usable pseudocode from decompiler,0x1437e41a4,assembly/1437e51a0.asm
 0x143be78d0,failed,No usable pseudocode from decompiler,,../assembly/143be78d0.asm
 0x1441ed9c0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000144256584) overlaps instruction at (ram,0x000144256583)",,../assembly/1441ed9c0.asm
 0x1442967e0,failed,No usable pseudocode from decompiler,,../assembly/1442967e0.asm

@@ -3,21 +3,21 @@
   "totals": {
     "ambiguous": 3,
     "baseline": 398234,
-    "failed": 36,
-    "queued": 24856,
-    "recovered": 8673
+    "failed": 37,
+    "queued": 10713,
+    "recovered": 22815
   },
-  "batches": 134,
-  "addresses_attempted": 8576,
-  "elapsed_seconds": 958.8,
+  "batches": 355,
+  "addresses_attempted": 22720,
+  "elapsed_seconds": 2711.2,
   "batch_outcomes": {
-    "failed": 31,
-    "recovered": 8545
+    "failed": 33,
+    "recovered": 22687
   },
   "recovered_fallbacks": 0,
-  "timeouts": 2,
-  "new_pseudocode_bytes": 6232754,
-  "addresses_per_minute": 627.8,
+  "timeouts": 3,
+  "new_pseudocode_bytes": 28382640,
+  "addresses_per_minute": 588.3,
   "recommended_batch_size": 256,
   "workers": 1,
   "benchmark": {
@@ -98,5 +98,5 @@
     "scope": "Curated behavioral regression cases. Rules without a labeled case have unmeasured precision."
   },
   "storage_growth_bytes": null,
-  "constant_return_models": 1201
+  "constant_return_models": 1203
 }

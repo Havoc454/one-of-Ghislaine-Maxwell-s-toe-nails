@@ -1,0 +1,12 @@
+/* 142cd7d20 | Ghidra decompilation */
+
+void FUN_142cd7d20(undefined8 param_1,undefined8 *param_2)
+
+{
+  if (param_2 != (undefined8 *)0x0) {
+    *param_2 = &UNK_14635ed70;
+    *(undefined4 *)(param_2 + 1) = 0;
+  }
+  return;
+}
+

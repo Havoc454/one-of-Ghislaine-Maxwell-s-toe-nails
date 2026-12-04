@@ -613,6 +613,7 @@ std::uint32_t fn_142ed7e30() { return 0x68e6c74u; }
 std::uint32_t fn_142f1ca10() { return 0x9eu; }
 std::uint32_t fn_14301be00() { return 0x7du; }
 std::uint32_t fn_143135860() { return 0x480u; }
+std::uint32_t fn_1431361a0() { return 0xeb0u; }
 std::uint32_t fn_1431c32c0() { return 0x11bu; }
 std::uint32_t fn_1431c3700() { return 0x115u; }
 std::uint32_t fn_1431c5720() { return 0xe3199c86u; }
@@ -1204,4 +1205,5 @@ std::uint32_t fn_145f18ed0() { return 0x23b225d1u; }
 std::uint32_t fn_145f18ee0() { return 0xc74bd099u; }
 std::uint32_t fn_145f18ef0() { return 0x991920fau; }
 std::uint32_t fn_145f18f30() { return 0x913d1f09u; }
+std::uint32_t fn_145f36270() { return 0xb0u; }
 }

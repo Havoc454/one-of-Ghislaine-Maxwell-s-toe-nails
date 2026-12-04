@@ -1,0 +1,11 @@
+/* 14224a950 | Ghidra decompilation */
+
+void FUN_14224a950(undefined8 param_1,undefined8 *param_2)
+
+{
+  if (param_2 != (undefined8 *)0x0) {
+    *param_2 = &UNK_14619afd0;
+  }
+  return;
+}
+
