@@ -1,0 +1,115 @@
+/* 143a94e70 | Ghidra decompilation */
+
+undefined2 * FUN_143a94e70(undefined8 param_1,undefined2 *param_2)
+
+{
+  undefined8 uVar1;
+  undefined2 *in_RAX;
+  undefined1 auVar2 [16];
+  
+  if (param_2 == (undefined2 *)0x0) {
+    return in_RAX;
+  }
+  *param_2 = 1;
+  *(undefined8 *)(param_2 + 2) = 0x3f000000;
+  *(undefined8 *)(param_2 + 6) = 0x3dcccccd3e800000;
+  *(undefined8 *)(param_2 + 10) = 0x3f8000003f800000;
+  *(undefined8 *)(param_2 + 0xe) = 0x42a0000041a00000;
+  *(undefined8 *)(param_2 + 0x12) = 0x3f00000042d40000;
+  *(undefined8 *)(param_2 + 0x16) = 0x3f0000003f000000;
+  *(undefined8 *)(param_2 + 0x1a) = 0x3fc8f5c300000000;
+  *(undefined8 *)(param_2 + 0x1e) = 0x41c800003f400000;
+  *(undefined1 *)(param_2 + 0x22) = 0;
+  *(undefined8 *)(param_2 + 0x24) = 0x4248000041c80000;
+  *(undefined8 *)(param_2 + 0x28) = 0xc2c80000c2a00000;
+  *(undefined8 *)(param_2 + 0x2c) = 0xc2f00000c2700000;
+  *(undefined8 *)(param_2 + 0x30) = 0x3dcccccdc2f00000;
+  *(undefined8 *)(param_2 + 0x34) = 0x3ccccccd3f000000;
+  *(undefined8 *)(param_2 + 0x38) = 0x3a83126f3ccccccd;
+  *(undefined8 *)(param_2 + 0x3c) = 0x3d23d70a;
+  *(undefined8 *)(param_2 + 0x40) = 0x3f266666;
+  *(undefined8 *)(param_2 + 0x44) = 0x3e8000003f266666;
+  *(undefined8 *)(param_2 + 0x48) = 0x3f8000003ecccccd;
+  *(undefined8 *)(param_2 + 0x4c) = 0x3f59999a3e99999a;
+  *(undefined8 *)(param_2 + 0x50) = 0x4120000041000000;
+  *(undefined8 *)(param_2 + 0x54) = 0x3f80000040000000;
+  *(undefined1 *)(param_2 + 0x58) = 0;
+  *(undefined8 *)(param_2 + 0x5a) = 0x3e8000003f000000;
+  *(undefined4 *)(param_2 + 0x5e) = 0x3f000000;
+  *(undefined1 *)(param_2 + 0x60) = 0;
+  *(undefined8 *)(param_2 + 0x62) = 0xbe8000003f733333;
+  *(undefined8 *)(param_2 + 0x66) = 0x410000003e800000;
+  *(undefined4 *)(param_2 + 0x6a) = 0x40600000;
+  *(undefined1 (*) [16])(param_2 + 0x6c) = SUB6416(ZEXT464(0x2ee),0);
+  *(undefined8 *)(param_2 + 0x74) = 0x3e800000becccccd;
+  *(undefined1 *)(param_2 + 0x78) = 0;
+  *(undefined8 *)(param_2 + 0x7a) = 0x3ecccccd3eb33333;
+  *(undefined8 *)(param_2 + 0x7e) = 0x3f8000003f666666;
+  *(undefined8 *)(param_2 + 0x82) = 0x40a0000040400000;
+  *(undefined8 *)(param_2 + 0x86) = 0xbe8ccccdbe4ccccd;
+  *(undefined8 *)(param_2 + 0x8a) = 0x3e4ccccdbe8ccccd;
+  *(undefined8 *)(param_2 + 0x8e) = 0xbd99999abe4ccccd;
+  *(undefined4 *)(param_2 + 0x92) = 0;
+  param_2[0x94] = 0;
+  *(undefined8 *)(param_2 + 0x96) = 0x41c8000042c80000;
+  *(undefined8 *)(param_2 + 0x9a) = 0x4120000042480000;
+  *(undefined8 *)(param_2 + 0x9e) = 0x40c0000042960000;
+  *(undefined8 *)(param_2 + 0xa2) = 0x4120000040400000;
+  *(undefined4 *)(param_2 + 0xa6) = 0x41f00000;
+  *(undefined8 *)(param_2 + 0xa8) = 0;
+  *(undefined4 *)(param_2 + 0xac) = 0;
+  *(undefined8 *)(param_2 + 0xb0) = 0;
+  *(undefined4 *)(param_2 + 0xb4) = 0;
+  *(undefined8 *)(param_2 + 0xb8) = 0;
+  *(undefined4 *)(param_2 + 0xbc) = 0;
+  *(undefined8 *)(param_2 + 0xc0) = 0;
+  *(undefined4 *)(param_2 + 0xc4) = 0;
+  *(undefined8 *)(param_2 + 200) = 0x7d0000007d0;
+  *(undefined8 *)(param_2 + 0xcc) = 0x3e0000003f000000;
+  *(undefined8 *)(param_2 + 0xd0) = 0x12c000000c8;
+  *(undefined8 *)(param_2 + 0xd4) = 0x4b000000000;
+  *(undefined4 *)(param_2 + 0xd8) = 500;
+  *(undefined8 *)(param_2 + 0xda) = 0x3eb333333dcccccd;
+  *(undefined4 *)(param_2 + 0xde) = 0x3f800000;
+  *(undefined1 *)(param_2 + 0xe0) = 1;
+  *(undefined8 *)(param_2 + 0xe2) = 0x3dcccccd3f000000;
+  *(undefined8 *)(param_2 + 0xe6) = 0x3ee666663f000000;
+  param_2[0xea] = 0x100;
+  *(undefined8 *)(param_2 + 0xec) = 0x3eb333333ee66666;
+  *(undefined8 *)(param_2 + 0xf0) = 0x417000003f000000;
+  *(undefined8 *)(param_2 + 0xf4) = 0x3dcccccd40a00000;
+  *(undefined8 *)(param_2 + 0xf8) = 0x3cf5c28f3f4ccccd;
+  *(undefined8 *)(param_2 + 0xfc) = 0x3d4ccccd3e800000;
+  *(undefined8 *)(param_2 + 0x100) = 0x3e8000003e800000;
+  *(undefined4 *)(param_2 + 0x104) = 0x3cf5c28f;
+  *(undefined1 *)(param_2 + 0x106) = 1;
+  *(undefined4 *)(param_2 + 0x108) = 7;
+  *(undefined4 *)(param_2 + 0x10a) = 7;
+  *(undefined4 *)(param_2 + 0x10c) = 7;
+  *(undefined4 *)(param_2 + 0x10e) = 7;
+  *(undefined8 *)(param_2 + 0x110) = 0x700000007;
+  *(undefined8 *)(param_2 + 0x114) = 0x40a0000040400000;
+  *(undefined8 *)(param_2 + 0x118) = 0x5dc000003e8;
+  *(undefined8 *)(param_2 + 0x11c) = 0x3f3333333fd9999a;
+  *(undefined8 *)(param_2 + 0x120) = 0x453b800000000000;
+  *(undefined8 *)(param_2 + 0x124) = 0x3f0000003fa66666;
+  *(undefined8 *)(param_2 + 0x128) = 0x1f4be4ccccd;
+  *(undefined8 *)(param_2 + 300) = 0x404000003f19999a;
+  *(undefined8 *)(param_2 + 0x130) = 0x4080000041c80000;
+  *(undefined8 *)(param_2 + 0x134) = 0x7d03f800000;
+  *(undefined1 *)(param_2 + 0x138) = 0;
+  *(undefined4 *)(param_2 + 0x13a) = 0x3fc00000;
+  FUN_145d9f380(param_2 + 0x13c);
+  FUN_145d9f380(param_2 + 0x180);
+  auVar2._8_4_ = 0x42480000;
+  auVar2._0_8_ = 0x4248000042480000;
+  auVar2._12_4_ = 0x42480000;
+  uVar1 = vmovlps_avx(auVar2);
+  *(undefined8 *)(param_2 + 0x1c4) = uVar1;
+  *(undefined8 *)(param_2 + 0x1c8) = 0x3e83e19999a;
+  *(undefined8 *)(param_2 + 0x1cc) = 0x3e800000bb8;
+  *(undefined8 *)(param_2 + 0x6e) = 0x55cdf626d1026f2c;
+  *(undefined4 *)(param_2 + 0x72) = 0xf9908c36;
+  return param_2;
+}
+

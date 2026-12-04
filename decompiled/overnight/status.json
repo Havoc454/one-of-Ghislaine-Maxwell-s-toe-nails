@@ -1,0 +1,102 @@
+{
+  "stop_reason": "Running; last checkpoint saved",
+  "totals": {
+    "ambiguous": 3,
+    "baseline": 398234,
+    "failed": 36,
+    "queued": 24856,
+    "recovered": 8673
+  },
+  "batches": 134,
+  "addresses_attempted": 8576,
+  "elapsed_seconds": 958.8,
+  "batch_outcomes": {
+    "failed": 31,
+    "recovered": 8545
+  },
+  "recovered_fallbacks": 0,
+  "timeouts": 2,
+  "new_pseudocode_bytes": 6232754,
+  "addresses_per_minute": 627.8,
+  "recommended_batch_size": 256,
+  "workers": 1,
+  "benchmark": {
+    "cases": [
+      {
+        "address": "0x1400063f0",
+        "expected": [
+          "import wrapper",
+          "GetCurrentThreadIdWrapper"
+        ],
+        "predicted": [
+          "import wrapper",
+          "GetCurrentThreadIdWrapper"
+        ],
+        "outcome": "match"
+      },
+      {
+        "address": "0x140004810",
+        "expected": [
+          "instruction body",
+          "ReturnZero"
+        ],
+        "predicted": [
+          "instruction body",
+          "ReturnZero"
+        ],
+        "outcome": "match"
+      },
+      {
+        "address": "0x145a2df70",
+        "expected": [
+          "metadata loader",
+          "LoadSpeecheventsMetadata"
+        ],
+        "predicted": [
+          "metadata loader",
+          "LoadSpeecheventsMetadata"
+        ],
+        "outcome": "match"
+      },
+      {
+        "address": "0x141e77c40",
+        "expected": null,
+        "predicted": null,
+        "outcome": "correct abstention"
+      },
+      {
+        "address": "0x141e37a20",
+        "expected": null,
+        "predicted": null,
+        "outcome": "correct abstention"
+      },
+      {
+        "address": "0x141e49230",
+        "expected": null,
+        "predicted": null,
+        "outcome": "correct abstention"
+      }
+    ],
+    "outcomes": {
+      "match": 3,
+      "correct abstention": 3
+    },
+    "by_rule": {
+      "import wrapper": {
+        "match": 1
+      },
+      "instruction body": {
+        "match": 1
+      },
+      "metadata loader": {
+        "match": 1
+      },
+      "outside covered rules": {
+        "correct abstention": 3
+      }
+    },
+    "scope": "Curated behavioral regression cases. Rules without a labeled case have unmeasured precision."
+  },
+  "storage_growth_bytes": null,
+  "constant_return_models": 1201
+}

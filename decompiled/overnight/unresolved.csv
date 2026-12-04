@@ -1,0 +1,40 @@
+﻿virtual_address,outcome,evidence,reference,source
+0x140016fa0,ambiguous,Independent entry evidence needed for jump,0x144dda14e,
+0x1400c17e0,failed,Decompiler supplied no diagnostic,,../assembly/1400c17e0.asm
+0x140391ec0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000142887cd9) overlaps instruction at (ram,0x000142887cd7)",,../assembly/140391ec0.asm
+0x1408a9d80,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000144f7243c) overlaps instruction at (ram,0x000144f72435)",,../assembly/1408a9d80.asm
+0x140aca500,failed,No usable pseudocode from decompiler,,../assembly/140aca500.asm
+0x140cdc1b0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000143c2a59d) overlaps instruction at (ram,0x000143c2a59b)",,../assembly/140cdc1b0.asm
+0x140e7c7d0,failed,Low-level Error: Bad instruction count exceeded:     ...     No pcode could be generated at address: r0x000141457dae,,../assembly/140e7c7d0.asm
+0x140f9ecb0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001428879e3) overlaps instruction at (ram,0x0001428879e0)",,../assembly/140f9ecb0.asm
+0x1411550a0,failed,Low-level Error: Bad instruction count exceeded:     ...     No pcode could be generated at address: r0x00014098a249,,../assembly/1411550a0.asm
+0x1411917b0,failed,No usable pseudocode from decompiler,,../assembly/1411917b0.asm
+0x141987ec0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000140a36bb3) overlaps instruction at (ram,0x000140a36bb2)",,../assembly/141987ec0.asm
+0x141995f70,failed,No usable pseudocode from decompiler,,../assembly/141995f70.asm
+0x141a51120,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000142a9443a) overlaps instruction at (ram,0x000142a94439)",,../assembly/141a51120.asm
+0x141f128f0,failed,timeout,,../assembly/141f128f0.asm
+0x141f45850,failed,timeout,,../assembly/141f45850.asm
+0x14221cfb0,failed,Low-level Error: Bad instruction count exceeded:     ...     No pcode could be generated at address: r0x0001422b695e,,../assembly/14221cfb0.asm
+0x1422c6ea0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x00014142c1ee) overlaps instruction at (ram,0x00014142c1ec)",,../assembly/1422c6ea0.asm
+0x142526520,failed,No usable pseudocode from decompiler,,../assembly/142526520.asm
+0x142528830,failed,No usable pseudocode from decompiler,,../assembly/142528830.asm
+0x142553500,failed,No usable pseudocode from decompiler,,../assembly/142553500.asm
+0x14278a3c0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x00014287b438) overlaps instruction at (ram,0x00014287b436)",,../assembly/14278a3c0.asm
+0x142d13d30,ambiguous,Independent entry evidence needed for jump,0x142d13e20,
+0x1431face0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001455bc4fd) overlaps instruction at (ram,0x0001455bc4fb)",,../assembly/1431face0.asm
+0x1434b4490,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001411e3bef) overlaps instruction at (ram,0x0001411e3bed)",,../assembly/1434b4490.asm
+0x143be78d0,failed,No usable pseudocode from decompiler,,../assembly/143be78d0.asm
+0x1441ed9c0,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000144256584) overlaps instruction at (ram,0x000144256583)",,../assembly/1441ed9c0.asm
+0x1442967e0,failed,No usable pseudocode from decompiler,,../assembly/1442967e0.asm
+0x1446ff160,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000141c56239) overlaps instruction at (ram,0x000141c56238)",,../assembly/1446ff160.asm
+0x14484d960,failed,No usable pseudocode from decompiler,,../assembly/14484d960.asm
+0x144860d80,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x00014014b57c) overlaps instruction at (ram,0x00014014b57a)",,../assembly/144860d80.asm
+0x1448792f0,ambiguous,Independent entry evidence needed for jump,0x14487931f,
+0x144921730,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x0001449580be) overlaps instruction at (ram,0x0001449580bd)",,../assembly/144921730.asm
+0x14512da80,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000144b3d8f2) overlaps instruction at (ram,0x000144b3d8f1)",,../assembly/14512da80.asm
+0x145388a70,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000143147cba) overlaps instruction at (ram,0x000143147cb8)",,../assembly/145388a70.asm
+0x145388b50,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x000143147cba) overlaps instruction at (ram,0x000143147cb8)",,../assembly/145388b50.asm
+0x1453fc570,failed,No usable pseudocode from decompiler,,../assembly/1453fc570.asm
+0x1454fa2e0,failed,No usable pseudocode from decompiler,,../assembly/1454fa2e0.asm
+0x1459c8410,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x00014314f201) overlaps instruction at (ram,0x00014314f200)",,../assembly/1459c8410.asm
+0x1459c8750,failed,"Low-level Error: Bad instruction count exceeded:     ...     Instruction at (ram,0x00014314f201) overlaps instruction at (ram,0x00014314f200)",,../assembly/1459c8750.asm

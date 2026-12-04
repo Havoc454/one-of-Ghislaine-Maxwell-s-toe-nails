@@ -1,0 +1,11 @@
+/* 142513800 | Ghidra decompilation */
+
+void FUN_142513800(undefined8 param_1,longlong *param_2)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x00014251380c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*param_2 + 0x18))(param_2,0);
+  return;
+}
+

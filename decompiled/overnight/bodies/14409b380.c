@@ -1,0 +1,16 @@
+/* 14409b380 | Ghidra decompilation */
+
+undefined8 * FUN_14409b380(undefined8 param_1,undefined8 *param_2)
+
+{
+  undefined8 *in_RAX;
+  
+  if (param_2 == (undefined8 *)0x0) {
+    return in_RAX;
+  }
+  InitObject_VTable_1465a20d0_145176b50(param_2,1);
+  *param_2 = &UNK_1465a28c8;
+  *(undefined4 *)(param_2 + 8) = 0;
+  return param_2;
+}
+

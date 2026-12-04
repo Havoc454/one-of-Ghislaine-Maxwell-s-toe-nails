@@ -1,0 +1,10 @@
+/* 142aebbd0 | Ghidra decompilation */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 FUN_142aebbd0(void)
+
+{
+  return _DAT_14697b8c0;
+}
+

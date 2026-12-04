@@ -1,0 +1,15 @@
+/* 1423ce460 | Ghidra decompilation */
+
+void FUN_1423ce460(undefined8 param_1,undefined4 *param_2)
+
+{
+  if (param_2 != (undefined4 *)0x0) {
+    *param_2 = 0;
+    *(undefined8 *)(param_2 + 2) = 0;
+    param_2[4] = 0;
+    *(undefined8 *)(param_2 + 6) = 0;
+    param_2[8] = 0;
+  }
+  return;
+}
+
