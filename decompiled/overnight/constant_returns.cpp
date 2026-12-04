@@ -1112,6 +1112,7 @@ std::uint32_t fn_1458b5510() { return 0xbu; }
 std::uint32_t fn_1458b5520() { return 0x5u; }
 std::uint32_t fn_145a54f10() { return 0x9u; }
 std::uint32_t fn_145a78c30() { return 0xa0u; }
+std::uint32_t fn_145a78c90() { return 0x130u; }
 std::uint32_t fn_145a78cf0() { return 0xc0u; }
 std::uint32_t fn_145a78d50() { return 0xf0u; }
 std::uint32_t fn_145aaa760() { return 0x48275716u; }
