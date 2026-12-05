@@ -1,10 +1,10 @@
 # Overnight decompilation
 
-Running; last checkpoint saved
+Queue settled; no new evidence remains to process
 
-This session processed 29,568 address attempts in 462 batches, with 29,535 bodies recovered, including 0 previous fallbacks. It recorded 3 decompiler timeouts and added 35,993,813 bytes of pseudocode.
+This session processed 3,865 address attempts in 61 batches, with 1,633 bodies recovered, including 0 previous fallbacks. It recorded 0 decompiler timeouts and added 3,017,017 bytes of pseudocode.
 
-The queue has 3,865 addresses remaining. Measured throughput was 583.2 attempts per minute during committed batches.
+The queue has 0 addresses remaining. Measured throughput was 782.3 attempts per minute during committed batches.
 
 ## Review queue
 

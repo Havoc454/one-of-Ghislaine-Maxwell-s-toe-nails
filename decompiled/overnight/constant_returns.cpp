@@ -1206,5 +1206,9 @@ std::uint32_t fn_145f18ed0() { return 0x23b225d1u; }
 std::uint32_t fn_145f18ee0() { return 0xc74bd099u; }
 std::uint32_t fn_145f18ef0() { return 0x991920fau; }
 std::uint32_t fn_145f18f30() { return 0x913d1f09u; }
+std::uint32_t fn_145f291a0() { return 0x1cu; }
+std::uint32_t fn_145f2c550() { return 0x160u; }
 std::uint32_t fn_145f36270() { return 0xb0u; }
+std::uint32_t fn_145f36430() { return 0xe0u; }
+std::uint32_t fn_145f36630() { return 0x150u; }
 }

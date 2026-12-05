@@ -8715,9 +8715,22 @@
 0x145f0a2a0,WriteU8_19,high for matched behavior,exact instruction pattern,instruction body,Stores argument 2 into the U8 field at byte offset 0x19 from argument 1.,1,../readable/additional/1_145f09a20.c
 0x145f0aaa0,ReadGlobalU64_146cec7e0,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146cec7e0.,1,bodies/145f0aaa0.c
 0x145f0aab0,ReadGlobalU64_146cec100,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146cec100.,1,bodies/145f0aab0.c
+0x145f172c0,GetAddress_141a9b300,high for matched behavior,exact instruction pattern,instruction body,Returns address 0x141a9b300.,1,bodies/145f172c0.c
 0x145f17ff0,ReadGlobalU32_14ab76970,high for matched behavior,exact instruction pattern,instruction body,Returns the U32 value at image address 0x14ab76970.,1,../readable/additional/1_145f15970.c
 0x145f28a70,ReadU64_8,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 field at byte offset 0x8 from argument 1.,1,../readable/additional/1_145f288e0.c
+0x145f291a0,Return_1c,high for matched behavior,exact instruction pattern,instruction body,Returns the 32-bit constant 0x1c.,1,bodies/145f291a0.c
+0x145f29310,ReadGlobalU64_146d79b88,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146d79b88.,1,bodies/145f29310.c
+0x145f29320,ReadGlobalU64_146d794a0,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146d794a0.,1,bodies/145f29320.c
 0x145f29440,ReadU32_4C,high for matched behavior,exact instruction pattern,instruction body,Returns the U32 field at byte offset 0x4c from argument 1.,1,../readable/additional/1_145f288e0.c
+0x145f2ac90,ReadGlobalU64_146d81440,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146d81440.,1,bodies/145f2ac90.c
+0x145f2c550,Return_160,high for matched behavior,exact instruction pattern,instruction body,Returns the 32-bit constant 0x160.,1,bodies/145f2c550.c
+0x145f34b70,ReadGlobalU64_146dcfac0,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146dcfac0.,1,bodies/145f34b70.c
+0x145f34ba0,ReadGlobalU64_146dcd2f0,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146dcd2f0.,1,bodies/145f34ba0.c
+0x145f34bc0,ReadGlobalU64_146dcb2a8,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146dcb2a8.,1,bodies/145f34bc0.c
+0x145f36430,Return_e0,high for matched behavior,exact instruction pattern,instruction body,Returns the 32-bit constant 0xe0.,1,bodies/145f36430.c
+0x145f36630,Return_150,high for matched behavior,exact instruction pattern,instruction body,Returns the 32-bit constant 0x150.,1,bodies/145f36630.c
+0x145f39e30,ReadGlobalU64_146de4bf8,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146de4bf8.,1,bodies/145f39e30.c
+0x145f39e40,ReadGlobalU64_146de2408,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146de2408.,1,bodies/145f39e40.c
 0x140057650,ReadGlobalU64_146c647e8,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146c647e8.,0,../readable/additional/1_140027310.c
 0x1400702e0,WriteU8_C8,high for matched behavior,exact instruction pattern,instruction body,Stores argument 2 into the U8 field at byte offset 0xc8 from argument 1.,0,../readable/additional/1_1400580d0.c
 0x140071c80,ReadGlobalU64_146d42610,high for matched behavior,exact instruction pattern,instruction body,Returns the U64 value at image address 0x146d42610.,0,../readable/additional/1_1400580d0.c

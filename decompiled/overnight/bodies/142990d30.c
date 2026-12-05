@@ -1,0 +1,93 @@
+/* 142990d30 | Ghidra decompilation */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_142990d30(void)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  
+  _DAT_147bc4670 = &UNK_14630d610;
+  FUN_14299ed80();
+  _DAT_147bc46b0 = &UNK_14630bae0;
+  FUN_14299eda0(&DAT_147bc46b0);
+  plVar1 = plRam0000000147bc46c0;
+  if (iRam0000000147bc46bc != 0) {
+    plVar3 = plRam0000000147bc46c0;
+    iVar2 = iRam0000000147bc46bc;
+    do {
+      if (*plVar3 != 0) {
+        iVar2 = iVar2 + -1;
+        *plVar3 = 0;
+        iRam0000000147bc46bc = iVar2;
+      }
+      plVar3 = plVar3 + 2;
+    } while (iVar2 != 0);
+  }
+  if (plVar1 != (longlong *)0x0) {
+    FreeGameMemory();
+  }
+  _DAT_147bc46b8 = 0;
+  plRam0000000147bc46c0 = (longlong *)0x0;
+  _DAT_147bc4670 = &UNK_1461d20e0;
+  if (iRam0000000147bc469c != 0) {
+    lVar4 = lRam0000000147bc46a0 + 0x18;
+    iVar2 = iRam0000000147bc469c;
+    do {
+      if (*(longlong *)(lVar4 + -0x18) != 0) {
+        *(undefined8 *)(lVar4 + -0x18) = 0;
+        FUN_14131d9d0(lVar4);
+        iVar2 = iRam0000000147bc469c + -1;
+        iRam0000000147bc469c = iVar2;
+      }
+      lVar4 = lVar4 + 0x20;
+    } while (iVar2 != 0);
+  }
+  if (lRam0000000147bc46a0 != 0) {
+    FreeGameMemory(lRam0000000147bc46a0);
+  }
+  uRam0000000147bc4698 = 0;
+  lRam0000000147bc46a0 = 0;
+  if (iRam0000000147bc468c != 0) {
+    lVar4 = lRam0000000147bc4690 + 0x1c;
+    iVar2 = iRam0000000147bc468c;
+    do {
+      if (*(longlong *)(lVar4 + -0x1c) != 0) {
+        *(undefined8 *)(lVar4 + -0x1c) = 0;
+        FUN_14131d9d0(lVar4 + 4);
+        FUN_14131d9d0(lVar4);
+        iVar2 = iRam0000000147bc468c + -1;
+        iRam0000000147bc468c = iVar2;
+      }
+      lVar4 = lVar4 + 0x28;
+    } while (iVar2 != 0);
+  }
+  if (lRam0000000147bc4690 != 0) {
+    FreeGameMemory();
+  }
+  plVar1 = plRam0000000147bc4680;
+  uRam0000000147bc4688 = 0;
+  lRam0000000147bc4690 = 0;
+  if (iRam0000000147bc467c != 0) {
+    plVar3 = plRam0000000147bc4680;
+    iVar2 = iRam0000000147bc467c;
+    do {
+      if (*plVar3 != 0) {
+        iVar2 = iVar2 + -1;
+        *plVar3 = 0;
+        iRam0000000147bc467c = iVar2;
+      }
+      plVar3 = plVar3 + 2;
+    } while (iVar2 != 0);
+  }
+  if (plVar1 != (longlong *)0x0) {
+    FreeGameMemory();
+  }
+  _DAT_147bc4678 = 0;
+  plRam0000000147bc4680 = (longlong *)0x0;
+  return;
+}
+

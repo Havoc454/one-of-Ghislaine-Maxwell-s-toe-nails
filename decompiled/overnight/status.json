@@ -1,23 +1,22 @@
 {
-  "stop_reason": "Running; last checkpoint saved",
+  "stop_reason": "Queue settled; no new evidence remains to process",
   "totals": {
-    "ambiguous": 3,
+    "ambiguous": 2235,
     "baseline": 398234,
     "failed": 37,
-    "queued": 3865,
-    "recovered": 29663
+    "recovered": 31296
   },
-  "batches": 462,
-  "addresses_attempted": 29568,
-  "elapsed_seconds": 3555.9,
+  "batches": 61,
+  "addresses_attempted": 3865,
+  "elapsed_seconds": 339.4,
   "batch_outcomes": {
-    "failed": 33,
-    "recovered": 29535
+    "ambiguous": 2232,
+    "recovered": 1633
   },
   "recovered_fallbacks": 0,
-  "timeouts": 3,
-  "new_pseudocode_bytes": 35993813,
-  "addresses_per_minute": 583.2,
+  "timeouts": 0,
+  "new_pseudocode_bytes": 3017017,
+  "addresses_per_minute": 782.3,
   "recommended_batch_size": 256,
   "workers": 1,
   "benchmark": {
@@ -98,5 +97,5 @@
     "scope": "Curated behavioral regression cases. Rules without a labeled case have unmeasured precision."
   },
   "storage_growth_bytes": null,
-  "constant_return_models": 1204
+  "constant_return_models": 1208
 }
