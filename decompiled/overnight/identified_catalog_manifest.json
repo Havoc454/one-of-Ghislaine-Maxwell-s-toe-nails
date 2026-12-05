@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generation": "ca51d2243b622a0be02ab348",
+  "binary_sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+  "preferred_image_base": "0x140000000",
+  "rule_version": "3",
+  "analysis_batch": 528,
+  "rows": 23456,
+  "row_counts": {
+    "reviewed": 140,
+    "machine": 23316
+  },
+  "catalog_sha256": "0185b55401f84785aec8ba0ac147eee4b3a74aad225a760d35f9c5d7290e0c9f",
+  "artifact_path_base": "workspace root",
+  "referring_functions": "Distinct indexed referring bodies and subsequently discovered direct caller edges",
+  "tools": {
+    "ghidra": "12.2",
+    "java": "java version \"27.0.1.1\" 2026-11-17",
+    "sqlite": "3.50.4"
+  },
+  "spreadsheet_text": "Formula-like text is escaped with a leading apostrophe. Original evidence remains in local inputs and databases."
+}

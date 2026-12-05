@@ -94,5 +94,6 @@
     "scope": "Curated behavioral regression cases. Rules without a labeled case have unmeasured precision."
   },
   "storage_growth_bytes": null,
-  "constant_return_models": 1208
+  "constant_return_models": 1208,
+  "catalog_generation": "ca51d2243b622a0be02ab348"
 }

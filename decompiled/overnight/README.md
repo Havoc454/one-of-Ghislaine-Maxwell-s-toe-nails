@@ -20,3 +20,7 @@ The queue has 0 addresses remaining. Measured throughput was 0.0 attempts per mi
 - [LoadTVPlaylistsMetadata](../readable/code/1440513d0.c) at `0x144056c80`. Passes common:/data/TVPlaylists.xml to 0x141795170, descriptor from 0x144054fd0, destination 0x149188528. Referenced by 0 indexed functions.
 
 [All machine suggestions](machine_identifications.csv) · [Constant-return C++ models](constant_returns.cpp) · [Unresolved boundaries and failures](unresolved.csv) · [Trial metrics and naming benchmark](status.json)
+
+[Identified catalog](identified_catalog.csv)
+
+<!-- identified-catalog-generation: ca51d2243b622a0be02ab348 -->
