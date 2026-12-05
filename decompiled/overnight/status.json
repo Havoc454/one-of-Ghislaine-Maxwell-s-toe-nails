@@ -6,18 +6,15 @@
     "failed": 37,
     "recovered": 31296
   },
-  "batches": 61,
-  "addresses_attempted": 3865,
-  "elapsed_seconds": 339.4,
-  "batch_outcomes": {
-    "ambiguous": 2232,
-    "recovered": 1633
-  },
+  "batches": 0,
+  "addresses_attempted": 0,
+  "elapsed_seconds": 3.4,
+  "batch_outcomes": {},
   "recovered_fallbacks": 0,
   "timeouts": 0,
-  "new_pseudocode_bytes": 3017017,
-  "addresses_per_minute": 782.3,
-  "recommended_batch_size": 256,
+  "new_pseudocode_bytes": 0,
+  "addresses_per_minute": 0,
+  "recommended_batch_size": null,
   "workers": 1,
   "benchmark": {
     "cases": [
